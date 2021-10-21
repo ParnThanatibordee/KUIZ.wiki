@@ -1,25 +1,26 @@
 ## Goal
 
-Thinking the KUIZ features list and detailed user stories for main uses of project evaluator app also, make mockup of some screens for designing the pattern and make a domain model design in UML.
+Creating the database setup for Django (including migration) and research how to choose role for Teacher and Student also, improve the user stories for more accurate by indicate from Retrospective(Evaluator).
 
-## List of Features
+## Features
 
-### Main Features
+1. Create a Django project work and migration.
+2. Add Retrospective for remind what have we done and what it need to improve.
 
-1. **Users Login have 2 different roles** (Teacher/Student).
-2. **Teachers login can make quizzes** including adding, changing and editing the questions. Also providing an answer. 
-3. **Student login can answer quizzes** including asking for explanation/method for questions. 
-4. Teachers can send **feedback** to students after the students have done a quiz.
-5. Both users login can see their **work history**. 
-6. All questions have a **limited time**.
-7. Questions come in **random order**.
-
-### Optional Features
-
-1. Restrict the **maximum attempt** for quiz
-2. **Marking feature** to remind a unanswered/skip question.
 
 ## Acceptance Criteria
 
-1. All features can be implemented and we know how to perform as described above.
-2. Mockups screen cover all the pages or navigation.
+1. All features can be implemented and perform as described above.
+2. The run server command work fine and can access localhost with no error.
+
+## Retrospective
+
+* What have we done so far?
+
+    - Created the static site for Django project work.
+    - Added Retrospective in Iteration1 and now on.
+
+* What could we modify or improve?
+
+    - The branch in our project should name the feature we do instead of Iteration.
+    - We quickly create branches that make branch document didn't update before main branch document done.
