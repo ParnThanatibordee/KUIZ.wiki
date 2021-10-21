@@ -20,3 +20,6 @@ Thinking the KUIZ features list and detailed user stories for main uses of proje
 2. **Marking feature** to remind a unanswered/skip question.
 
 ## Acceptance Criteria
+
+1. All features can be implemented and we know how to perform as described above.
+2. Mockups screen cover all the pages or navigation.
