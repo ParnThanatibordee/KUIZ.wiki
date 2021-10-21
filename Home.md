@@ -3,4 +3,4 @@ Welcome to the KUIZ wiki. This homepage is provide links to additional informati
 ### Project Documents
 - [Project Proposal](https://docs.google.com/document/d/1dA99N9JH35tk2GrXyjkxA900lRrlPYpIFktIZmbaF88/edit)
 - [[Vision Statement]]    
-- [[Requirement]]
+- [[Requirements]]
