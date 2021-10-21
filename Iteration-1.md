@@ -23,3 +23,18 @@ Thinking the KUIZ features list and detailed user stories for main uses of proje
 
 1. All features can be implemented and we know how to perform as described above.
 2. Mockups screen cover all the pages or navigation.
+
+## Retrospective
+
+* What have we done so far?
+
+    - Set up our project in Github repo.
+    - Finish the mockup screens.
+    - List the main feature and optional feature for our web app.
+
+* What could we modify or improve?
+
+    - The branch in our project should name the feature we do instead of Iteration.
+    - We quickly create branches that make branch document didn't update before main branch document done.
+    - The user stories isn't the feature what we need to do, but it's necessary to do for web application.
+    - No evaluator indicator for test how this iteration be? 
