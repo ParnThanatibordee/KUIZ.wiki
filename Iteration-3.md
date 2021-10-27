@@ -19,10 +19,9 @@ Create model for containing the information/topic/description about quiz, Make a
 
 * What have we done so far?
 
-    - 
-    -
+    - The register page for new users, also login and logout button.
+    - Add 2 Test cases for test out how Quiz model and Question model work or not?
 
 * What could we modify or improve?
 
-    - 
-    - 
+    - Most Issue didn't comment or tell that it fix or not.
