@@ -25,7 +25,7 @@
 
 * What could we modify or improve?
 
-    - Our meet time didn't match,
+    - Our meet time didn't match, so it hare to communicate/share the problems
     - 
    
     
