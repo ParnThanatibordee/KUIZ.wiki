@@ -9,6 +9,6 @@ Welcome to the KUIZ wiki. This homepage is provide links to additional informati
 ### Iteration Plans
 
 - [[Iteration 1]]
-- [Iteration2](../../wiki/Iteration-2)
-- [Iteration3](../../wiki/Iteration-3)
-- [Iteration4](../../wiki/Iteration-4)
+- [[Iteration 2]]
+- [[Iteration 3]]
+- [[Iteration 4]]
