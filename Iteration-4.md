@@ -19,12 +19,13 @@
 
 * What have we done so far?
 
-    - 
-    - 
-   
+    - User login for 2 roles
+    - Feedback system for Teacher
+    - Result page and Score of quiz
+
 * What could we modify or improve?
 
-    - 
+    - Our meet time didn't match,
     - 
    
     
