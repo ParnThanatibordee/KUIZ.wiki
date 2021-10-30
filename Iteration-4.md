@@ -1,6 +1,6 @@
 ## Goal
 
-User login indicate which role are they (Teacher or Student), the last page will be result page to show the score that they got, also as Teacher can sent Feedback to Student and as Student can tag a quiz for done it later.
+User login can indicate which role are they (Teacher or Student), the last page will be result page to show the score that they got, also as Teacher can sent Feedback to Student and as Student can tag a quiz for done it later.
 
 
 
