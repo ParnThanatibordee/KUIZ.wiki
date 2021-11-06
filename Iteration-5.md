@@ -20,9 +20,9 @@ Add code checker like Travis-Ci and Codecov, also implemented the left feature(Q
 
 * What have we done so far?
 
-    - 
-    - 
-    - 
+    - Customize the appearance of KUIZ for Demo
+    - Left features for KUIZ like Quiz have limited time and Question come in random order
+    - Adding Travis-Ci and Codecov
 
 * What could we modify or improve?
 
