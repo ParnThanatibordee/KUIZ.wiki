@@ -1,21 +1,20 @@
 ## Goal
 
-
+Add code checker like Travis-Ci and Codecov, also implemented the left feature(Quiz have limited time, Question come in random order and Teacher automated checking or self checking) and customize the web app appearance for web app demo.
 
 
 
 ## Features
 
-1. 
-2. 
-3. 
-4. 
-5. 
+1. Customize the exam, register, login, question, feedback and score page.
+2. Question come in random order and quiz have limited time.
+3. Add the code checker (Travis-Ci and Codecov).
+4. Teacher can checking the answer by him/herself or let it automated checking.
 
 ## Acceptance Criteria
 
 1. All features can be implemented and we know how to perform as described above.
-2. All test cases can run with no problem.
+2. The Travis-Ci build passing.
 
 ## Retrospective
 
