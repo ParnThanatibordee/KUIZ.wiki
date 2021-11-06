@@ -28,6 +28,4 @@ User login can indicate which role are they (Teacher or Student), the last page 
 * What could we modify or improve?
 
     - Our meet time didn't match, so it hare to communicate/share the problems
-    - 
-   
-    
+ 
