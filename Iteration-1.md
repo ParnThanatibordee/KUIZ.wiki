@@ -32,9 +32,16 @@ Thinking the KUIZ features list and detailed user stories for main uses of proje
     - Finish the mockup screens.
     - List the main feature and optional feature for our web app.
 
-* What could we modify or improve?
+* What problems are we encountered in this Iteration?
 
     - The branch in our project should name the feature we do instead of Iteration.
     - We quickly create branches that make branch document didn't update before main branch document done.
     - The user stories isn't the feature what we need to do, but it's necessary to do for web application.
     - No evaluator indicator for test how this iteration be? 
+
+* What could we modify or improve?
+
+    - Make descriptive name for Future Branches.
+    - Let one of the member add Hyperlink for document and wait for pull request.
+    - Add Retrospective for evaluator indicator.
+    - Change main feature to look more deep/unique description.
