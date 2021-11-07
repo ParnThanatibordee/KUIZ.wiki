@@ -20,7 +20,12 @@ Creating the database setup for Django (including migration) and research how to
     - Created the static site for Django project work.
     - Added Retrospective in Iteration1 and now on.
 
-* What could we modify or improve?
+* What problems are we encountered in this Iteration?
 
     - The branch in our project should name the feature we do instead of Iteration.
     - We quickly create branches that make branch document didn't update before main branch document done.
+
+* What could we modify or improve?
+
+    - Make descriptive name for Future Branches.
+    - Let one of the member add Hyperlink for document and wait for pull request.
