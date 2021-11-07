@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/887277342467186720/888448191190679552/unknown.png)
+![](https://raw.githubusercontent.com/ParnThanatibordee/KUIZ/Test-Case/logo/KUIZ%20logo.png)
 
 Welcome to the KUIZ wiki. This homepage is provide links to additional information about KUIZ for those who want to understand what KUIZ actually is or how it done.
 
