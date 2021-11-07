@@ -2,8 +2,6 @@
 
 User login can indicate which role are they (Teacher or Student), the last page will be result page to show the score that they got, also as Teacher can sent Feedback to Student and as Student can tag a quiz for done it later.
 
-
-
 ## Features
 
 1. User login has 2 roles (Teacher and Student).
@@ -21,11 +19,17 @@ User login can indicate which role are they (Teacher or Student), the last page 
 
 * What have we done so far?
 
-    - User login for 2 roles
-    - Feedback system for Teacher
-    - Result page and Score of quiz
+    - User login for 2 roles.
+    - Feedback system for Teacher.
+    - Result page and Score of quiz.
+
+* What problems are we encountered in this Iteration?
+
+    - Our meet time didn't match, so it hard to communicate/share the problems in coding.
+    - Group member didn't know how to install Pillow.
 
 * What could we modify or improve?
 
-    - Our meet time didn't match, so it hare to communicate/share the problems
+    - Make a appointment 1-2 day(s) before the meeting day.
+    - Ask TA for how to use/install the Pillow in python.
  
