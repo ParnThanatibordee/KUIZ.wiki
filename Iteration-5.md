@@ -26,7 +26,5 @@ Add code checker like Travis-Ci and Codecov, also implemented the left feature(Q
 
 * What could we modify or improve?
 
-    - 
-    - 
-   
+    - Make Issues and Branch name more descriptive.
     
