@@ -17,3 +17,7 @@ Welcome to the KUIZ wiki. This homepage is provide links to additional informati
 - [[Iteration 3]]
 - [[Iteration 4]]
 - [[Iteration 5]]
+
+### Other Documents
+
+- [Code Review Script & Checklist](https://docs.google.com/document/d/1luETsufY5XnB0iBwBmnntEnBFNOcx1yPk3k4vIoAunI)
