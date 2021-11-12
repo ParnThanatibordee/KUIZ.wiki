@@ -18,6 +18,8 @@ Welcome to the KUIZ wiki. This homepage is provide links to additional informati
 - [[Iteration 4]]
 - [[Iteration 5]]
 - [[Iteration 6]]
+
 ### Other Documents
 
 - [Code Review Script & Checklist](https://docs.google.com/document/d/1luETsufY5XnB0iBwBmnntEnBFNOcx1yPk3k4vIoAunI)
+- [Presentation Slides](https://docs.google.com/presentation/d/138oL4S3ZjgIw34HE7tcsD4tYHajTX1oS2BLKDOH8jDE/edit#slide=id.p)
