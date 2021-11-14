@@ -19,7 +19,9 @@ Implement the feature/stuff that left for the Final version of KUIZ web app, als
 
 * What have we done so far?
 
-    - 
+    - Re-model the Question, Quiz and Answer model.
+    - Added login required for taking a quiz or making a quiz.
+    - Make User profile show the history of quiz that they took.
 
 * What problems are we encountered in this Iteration?
 
