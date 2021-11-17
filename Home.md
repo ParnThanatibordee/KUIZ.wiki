@@ -18,6 +18,7 @@ Welcome to the KUIZ wiki. This homepage is provide links to additional informati
 - [[Iteration 4]]
 - [[Iteration 5]]
 - [[Iteration 6]]
+- [[Iteration 7]]
 
 ### Other Documents
 
