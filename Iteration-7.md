@@ -1,1 +1,30 @@
-Test
+## Goal
+
+Implemented the attempting in quiz for Student role and Only quiz owner can sent feedback, Fix the error or bug that teacher/friend mentioned in the demo, also making other authentication (Google) and refactor some code to ready for deploying the KUIZ to Heroku platform.
+
+## Features
+
+1. Fixed the error that student change the hyperlink in middle of the quiz question for skip or cheating.
+2. Added OAuthentication.
+3. Refactored the choice model code by created a new type of choice.
+4. Handled the case, Answer contain white spaces.
+5. Added User attempt and only quiz owner can feedback to student.
+
+## Acceptance Criteria
+
+1. All features can be implemented and we know how to perform as described above.
+2. The Heroku deploy work fine and have no error.
+
+## Retrospective
+
+* What have we done so far?
+
+    - 
+
+* What problems are we encountered in this Iteration?
+
+    - 
+
+* What could we modify or improve?
+
+    - 
