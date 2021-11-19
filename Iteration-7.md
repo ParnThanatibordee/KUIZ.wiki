@@ -23,7 +23,7 @@ Implemented the attempting in quiz for Student role and Only quiz owner can sent
 
 * What problems are we encountered in this Iteration?
 
-    - 
+    - When deploy the server, the register page disappear and appear the 500 error.
 
 * What could we modify or improve?
 
