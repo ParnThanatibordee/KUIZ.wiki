@@ -25,6 +25,7 @@ Implemented the attempting in quiz for Student role and Only quiz owner can sent
 
     - When deploy the server, the register page disappear and appear the 500 error.
     - Our grammar in text/description/document look quite not great.
+    - One of our members encountered Technical problem in Django.
 
 * What could we modify or improve?
 
