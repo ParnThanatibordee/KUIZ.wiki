@@ -9,6 +9,7 @@ Implemented the attempting in quiz for Student role and Only quiz owner can sent
 3. Refactored the choice model code by created a new type of choice.
 4. Handled the case, Answer contain white spaces.
 5. Added User attempt and only quiz owner can feedback to student.
+6. Added E2E test case.
 
 ## Acceptance Criteria
 
@@ -19,7 +20,9 @@ Implemented the attempting in quiz for Student role and Only quiz owner can sent
 
 * What have we done so far?
 
-    - 
+    - Fixed bug and error for deploying in Heroku
+    - Added another way to login with Google (OAuthentication)
+    - Deploy KUIZ into Heroku server
 
 * What problems are we encountered in this Iteration?
 
