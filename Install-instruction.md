@@ -1,10 +1,3 @@
-## Requirement before starting KUIZ
-
-| Name | Required version(s) |
-|------|---------------------|
-| Python | 3.7 or Higher |
-| Django | 3.2.7 or Higher |
-
 ### Getting Start
 
 1. Clone the respository to your machine or PC.
