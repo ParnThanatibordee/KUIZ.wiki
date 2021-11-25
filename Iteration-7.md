@@ -26,10 +26,11 @@ Implemented the attempting in quiz for Student role and Only quiz owner can sent
 
 * What problems are we encountered in this Iteration?
 
-    - When deploy the server, the register page disappear and appear the 500 error.
+    - When deploy the server, the register page disappear and appear the 500 error when DEBUG=False.
     - Our grammar in text/description/document look quite not great.
     - One of our members encountered Technical problem in Django.
 
 * What could we modify or improve?
 
     - Check the spelling and try to compose/think before writing.
+    - Ask Teacher Advisor for guiding/providing the solution.
