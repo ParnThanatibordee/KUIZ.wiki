@@ -15,7 +15,9 @@ Refactor the code for the cleaner code and improves the performance of coding an
 
 * What have we done so far?
 
-    - 
+    - Fixed the time and attempt to can't be zero or negative.
+    - Changed DEBUG=FALSE when Deployed.
+    - Added new more test case and E2E test.
 
 * What problems are we encountered in this Iteration?
 
