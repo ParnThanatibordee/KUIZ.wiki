@@ -21,7 +21,7 @@ Refactor the code for the cleaner code and improves the performance of coding an
 
 * What problems are we encountered in this Iteration?
 
-    - 
+    - AJAX in Django
 
 * What could we modify or improve?
 
