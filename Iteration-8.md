@@ -25,4 +25,4 @@ Refactor the code for the cleaner code and improves the performance of coding an
 
 * What could we modify or improve?
 
-    - 
+    - We decide to delete AJAX problem.
