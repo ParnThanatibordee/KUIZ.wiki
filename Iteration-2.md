@@ -22,7 +22,7 @@ Creating the database setup for Django (including migration) and research how to
 
 * What problems are we encountered in this Iteration?
 
-    - The branch in our project should name the feature we do instead of Iteration.
+    - The branch in our project should name the feature instead of Iteration.
     - We quickly create branches that make branch document didn't update before main branch document done.
 
 * What could we modify or improve?
