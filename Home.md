@@ -25,4 +25,4 @@ Welcome to the KUIZ wiki. This homepage is provide links to additional informati
 ### Other Documents
 
 - [Code Review Script & Checklist](https://docs.google.com/document/d/1luETsufY5XnB0iBwBmnntEnBFNOcx1yPk3k4vIoAunI)
-- [Presentation Slides](https://www.canva.com/design/DAExIbosDMA/M9QQrn9iGl_0P7DPgv5d1w/edit)
+- [Presentation Slides](https://www.canva.com/design/DAEy_se-5Lk/Mn4RXeO5rSy84PWs3PUQyg/view?utm_content=DAEy_se-5Lk&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
